@@ -1,0 +1,54 @@
+11:00:44:304 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on MyAccount Link
+11:00:44:850 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on Register Link
+11:00:44:854 [main] INFO  testCases.TC001_AccountRegistrationTest -Providing Customer Details
+11:00:46:382 [main] INFO  testCases.TC001_AccountRegistrationTest -Validating expected message
+11:00:46:420 [main] INFO  testCases.TC001_AccountRegistrationTest -*********************Finished test case TC001_AccountRegistrationTest****************
+11:00:49:551 [main] INFO  testCases.TC002_LoginTest -*****************Starting TC002_LoginTest*********************
+11:00:50:948 [main] INFO  testCases.TC002_LoginTest -*****************Finished TC002_LoginTest*********************
+11:01:12:177 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  D:\Automation_Course\OpenCart_Practice\master.xml
+
+11:01:14:712 [main] INFO  testCases.TC001_AccountRegistrationTest -*********************Starting test case TC001_AccountRegistrationTest****************
+11:01:15:005 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on MyAccount Link
+11:01:15:411 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on Register Link
+11:01:15:413 [main] INFO  testCases.TC001_AccountRegistrationTest -Providing Customer Details
+11:01:16:808 [main] INFO  testCases.TC001_AccountRegistrationTest -Validating expected message
+11:01:16:858 [main] INFO  testCases.TC001_AccountRegistrationTest -*********************Finished test case TC001_AccountRegistrationTest****************
+11:01:18:851 [main] INFO  testCases.TC002_LoginTest -*****************Starting TC002_LoginTest*********************
+11:01:20:426 [main] INFO  testCases.TC002_LoginTest -*****************Finished TC002_LoginTest*********************
+11:02:34:768 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  D:\Automation_Course\OpenCart_Practice\cross_browser.xml
+
+11:02:34:838 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest -*********************Starting test case TC001_AccountRegistrationTest****************
+11:02:34:859 [TestNG-tests-3] ERROR testCases.TC001_AccountRegistrationTest -Test Failed
+11:02:39:995 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest -*********************Starting test case TC001_AccountRegistrationTest****************
+11:02:40:351 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest -Clicked on MyAccount Link
+11:02:41:698 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest -Clicked on Register Link
+11:02:41:701 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest -Providing Customer Details
+11:02:51:788 [TestNG-tests-1] ERROR testCases.TC001_AccountRegistrationTest -Test Failed
+11:02:51:837 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest -*********************Starting test case TC001_AccountRegistrationTest****************
+11:02:52:212 [TestNG-tests-2] ERROR testCases.TC001_AccountRegistrationTest -Test Failed
+10:10:01:943 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  D:\Automation_Course\OpenCart_Practice\grid-docker.xml
+
+10:10:02:244 [main] INFO  testCases.TC001_AccountRegistrationTest -*********************Starting test case TC001_AccountRegistrationTest****************
+10:10:02:288 [main] ERROR testCases.TC001_AccountRegistrationTest -Test Failed
+10:12:07:039 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  D:\Automation_Course\OpenCart_Practice\grid-docker.xml
+
+10:12:23:916 [main] INFO  testCases.TC001_AccountRegistrationTest -*********************Starting test case TC001_AccountRegistrationTest****************
+10:12:24:100 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on MyAccount Link
+10:12:24:727 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on Register Link
+10:12:24:810 [main] INFO  testCases.TC001_AccountRegistrationTest -Providing Customer Details
+10:12:26:241 [main] INFO  testCases.TC001_AccountRegistrationTest -Validating expected message
+10:12:26:299 [main] INFO  testCases.TC001_AccountRegistrationTest -*********************Finished test case TC001_AccountRegistrationTest****************
+10:12:32:990 [main] INFO  testCases.TC002_LoginTest -*****************Starting TC002_LoginTest*********************
+10:12:35:317 [main] INFO  testCases.TC002_LoginTest -*****************Finished TC002_LoginTest*********************
+10:13:18:067 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  D:\Automation_Course\OpenCart_Practice\grid-docker.xml
+
+10:13:26:004 [main] INFO  testCases.TC001_AccountRegistrationTest -*********************Starting test case TC001_AccountRegistrationTest****************
+10:13:26:311 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on MyAccount Link
+10:13:26:935 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on Register Link
+10:13:26:939 [main] INFO  testCases.TC001_AccountRegistrationTest -Providing Customer Details
+10:13:29:089 [main] INFO  testCases.TC001_AccountRegistrationTest -Validating expected message

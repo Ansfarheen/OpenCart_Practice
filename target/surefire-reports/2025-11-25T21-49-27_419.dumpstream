@@ -1,0 +1,5 @@
+# Created at 2025-11-25T21:49:27.667
+Boot Manifest-JAR contains absolute paths in classpath 'D:\Automation_Course\OpenCart_Practice\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+

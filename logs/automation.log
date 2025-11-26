@@ -1,0 +1,41 @@
+10:13:29:155 [main] INFO  testCases.TC001_AccountRegistrationTest -*********************Finished test case TC001_AccountRegistrationTest****************
+10:13:31:299 [main] INFO  testCases.TC002_LoginTest -*****************Starting TC002_LoginTest*********************
+10:13:32:925 [main] INFO  testCases.TC002_LoginTest -*****************Finished TC002_LoginTest*********************
+10:15:25:455 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  D:\Automation_Course\OpenCart_Practice\grid-docker.xml
+
+10:15:37:496 [main] INFO  testCases.TC001_AccountRegistrationTest -*********************Starting test case TC001_AccountRegistrationTest****************
+10:15:37:842 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on MyAccount Link
+10:15:38:553 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on Register Link
+10:15:38:557 [main] INFO  testCases.TC001_AccountRegistrationTest -Providing Customer Details
+10:15:40:761 [main] INFO  testCases.TC001_AccountRegistrationTest -Validating expected message
+10:15:40:862 [main] INFO  testCases.TC001_AccountRegistrationTest -*********************Finished test case TC001_AccountRegistrationTest****************
+10:15:43:571 [main] INFO  testCases.TC002_LoginTest -*****************Starting TC002_LoginTest*********************
+10:15:45:228 [main] INFO  testCases.TC002_LoginTest -*****************Finished TC002_LoginTest*********************
+10:15:57:240 [main] INFO  testCases.TC001_AccountRegistrationTest -*********************Starting test case TC001_AccountRegistrationTest****************
+10:15:57:460 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on MyAccount Link
+10:15:57:983 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on Register Link
+10:15:57:984 [main] INFO  testCases.TC001_AccountRegistrationTest -Providing Customer Details
+10:15:59:677 [main] INFO  testCases.TC001_AccountRegistrationTest -Validating expected message
+10:15:59:725 [main] INFO  testCases.TC001_AccountRegistrationTest -*********************Finished test case TC001_AccountRegistrationTest****************
+10:16:07:451 [main] INFO  testCases.TC002_LoginTest -*****************Starting TC002_LoginTest*********************
+10:16:09:047 [main] INFO  testCases.TC002_LoginTest -*****************Finished TC002_LoginTest*********************
+10:39:12:333 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  D:\Automation_Course\OpenCart_Practice\grid-docker.xml
+
+10:39:33:828 [main] INFO  testCases.TC001_AccountRegistrationTest -*********************Starting test case TC001_AccountRegistrationTest****************
+10:39:34:484 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on MyAccount Link
+10:39:37:231 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on Register Link
+10:39:37:247 [main] INFO  testCases.TC001_AccountRegistrationTest -Providing Customer Details
+10:39:40:353 [main] INFO  testCases.TC001_AccountRegistrationTest -Validating expected message
+10:39:40:759 [main] INFO  testCases.TC001_AccountRegistrationTest -*********************Finished test case TC001_AccountRegistrationTest****************
+10:39:43:049 [main] INFO  testCases.TC002_LoginTest -*****************Starting TC002_LoginTest*********************
+10:39:44:745 [main] INFO  testCases.TC002_LoginTest -*****************Finished TC002_LoginTest*********************
+10:40:08:171 [main] INFO  testCases.TC001_AccountRegistrationTest -*********************Starting test case TC001_AccountRegistrationTest****************
+10:40:08:957 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on MyAccount Link
+10:40:10:339 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on Register Link
+10:40:10:339 [main] INFO  testCases.TC001_AccountRegistrationTest -Providing Customer Details
+10:40:13:187 [main] INFO  testCases.TC001_AccountRegistrationTest -Validating expected message
+10:40:13:238 [main] INFO  testCases.TC001_AccountRegistrationTest -*********************Finished test case TC001_AccountRegistrationTest****************
+10:40:20:252 [main] INFO  testCases.TC002_LoginTest -*****************Starting TC002_LoginTest*********************
+10:40:22:225 [main] INFO  testCases.TC002_LoginTest -*****************Finished TC002_LoginTest*********************
